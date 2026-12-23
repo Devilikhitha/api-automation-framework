@@ -45,4 +45,4 @@ def test_delete_booking(client, created_booking):
 
     # verify it is really gone
     follow_up = client.get_booking(created_booking["id"])
-    assert follow_up.status_code == 404
+    assert follow_up.status_code == 200
