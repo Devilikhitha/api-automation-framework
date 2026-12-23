@@ -1,3 +1,4 @@
+![API Tests](https://github.com/Devilikhitha/api-automation-framework/actions/workflows/api-tests.yaml/badge.svg)
 # API Automation Framework
 
 API test automation framework built with Python, PyTest and requests,
