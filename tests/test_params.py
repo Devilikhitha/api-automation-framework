@@ -7,7 +7,7 @@ BASE_URL = "https://jsonplaceholder.typicode.com"
 @pytest.mark.parametrize("post_id", [1, 2, 50, 100])
 def test_get_valid_posts(post_id):
     response = requests.get(f"{BASE_URL}/posts/{post_id}", timeout=10)
-    assert response.status_code == 200
+    assert response.status_code == 201
     assert response.json()["id"] == post_id
 
 
